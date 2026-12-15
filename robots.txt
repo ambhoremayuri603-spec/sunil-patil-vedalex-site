@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ambhoremayuri603-spec.github.io/sunil-patil-vedalex-site/sitemap.xml
